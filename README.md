@@ -9,6 +9,7 @@
  <a href="https://telegram.me/raheem_adamboev"><img src="https://img.shields.io/badge/Blog-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Blog"></a>
  <a href="https://medium.com/@raheemadamboev"><img src="https://img.shields.io/badge/Medium-444444?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a><br>
  <a href="https://x.com/raheemadamboev"><img src="https://img.shields.io/badge/X-444444?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+ <a href="https://www.reddit.com/user/raheemadamboev/"><img src="https://img.shields.io/badge/Reddit-ff4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
  <a href="https://telegram.me/raheemadamboev"><img src="https://img.shields.io/badge/Telegram-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
  <a href="https://www.instagram.com/raheemadamboev"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
  <a href="https://www.youtube.com/@raheemadamboev"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
