@@ -20,12 +20,12 @@
 | <a href="https://github.com/raheemadamboev/portfolio#freelance-projects">Freelance projects</a> | 1 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#native-android-libraries">Native Android libraries</a> | 9 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#native-android-apps">Hobby Native Android apps</a> | 239 | - |
-| <a href="https://github.com/raheemadamboev/portfolio#kotlin-multiplatform-applications">Hobby Kotlin Multiplatform apps</a> | 29 | - |
-| <a href="https://github.com/raheemadamboev/portfolio#wear-os-applications">Hobby Wear OS apps</a> | 1 | - |
-| <a href="https://github.com/raheemadamboev/portfolio#flutter-applications">Hobby Flutter apps</a> | 2 | - |
-| <a href="https://github.com/raheemadamboev/portfolio#react-native-applications">Hobby React Native apps</a> | 4 | - |
-| <a href="https://github.com/raheemadamboev/portfolio#desktop-applications">Hobby Desktop apps</a> | 1 | - |
-| <a href="https://github.com/raheemadamboev/portfolio#backend-applications">Hobby Backend apps</a> | 5 | - |
+| <a href="https://github.com/raheemadamboev/portfolio#kotlin-multiplatform-apps">Hobby Kotlin Multiplatform apps</a> | 29 | - |
+| <a href="https://github.com/raheemadamboev/portfolio#wear-os-apps">Hobby Wear OS apps</a> | 1 | - |
+| <a href="https://github.com/raheemadamboev/portfolio#flutter-apps">Hobby Flutter apps</a> | 2 | - |
+| <a href="https://github.com/raheemadamboev/portfolio#react-native-apps">Hobby React Native apps</a> | 4 | - |
+| <a href="https://github.com/raheemadamboev/portfolio#desktop-apps">Hobby Desktop apps</a> | 1 | - |
+| <a href="https://github.com/raheemadamboev/portfolio#backend-apps">Hobby Backend apps</a> | 5 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#programming-language-and-algorithm-playgrounds">Programming Language and Algorithm playgrounds</a> | 5 | - |
 
 > Updated at 01.12.2026.
@@ -245,7 +245,7 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 | **1** | **ZakoWatt - Zakovatda kuch** | The app is for people who want to play the quiz game "Zakovat" and get "Zakovat" questions with answers. The UI is modern and easy to use. The app also has a "Zakovat" timer and many more useful functions. All the questions are stored on the server, and locally once they are downloaded. The app is no longer on Google Play. | MVVM, Firebase, Google authentication, Kotlin Coroutines, Kotlin Flows, Room, Hilt Dependency Injection, R8, Git, ProGuard, Jetpack Navigation Component, ActivityX, FragmentX, Jetpack Paging, GSON, Exoplayer2, Glide, Animations, ViewBinding, Material 2, Robust to configuration changes and process death... | - |
 | **2** | **ZakoWatt Console** | Console app for ZakoWatt, so the owner can manage the project. They can manage resources, payments, users, and everything else that is connected to the server. | MVVM, Firebase, Kotlin Coroutines, Kotlin Flows, Room, Hilt Dependency Injection, ActivityX, Jetpack Paging, Glide, Animations, ViewBinding, Material 2, Robust to configuration changes and process death... | - |
 
-# Native Android Libraries
+# Native Android libraries
 
 | № | Name | Description | Navigation |
 |---|------|-------------|------------|
@@ -503,7 +503,7 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 | **238** | **M3 Expressive Floating Toolbar** | A simple app that demonstrates using FloatingToolbar in Material3 Expressive | Jetpack Compose, Material3, Material3 Expressive, Floating Toolbar... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/m3-expressive-floating-toolbar) |
 | **239** | **Media3 Custom Video Player** | A simple app that demonstrates implementing custom video player in Media3 | Jetpack Compose, Material3, Media3, ExoPlayer... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/media3-custom-video-player) |
 
-# Kotlin Multiplatform Applications
+# Kotlin Multiplatform apps
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
@@ -537,20 +537,20 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 | **28** | **KSafe Demo** | A simple app that demonstrates using KSafe for storing data encrypted in Compose Multiplatform | MVVM, Kotlin Multiplatform, Kotlin Multiplatform Mobile, Compose Multiplatform, Jetpack Compose, ViewModel, Material3, Kotlin Serialization, KSafe... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/ksafe-demo) |
 | **29** | **CMP Locale Change** | A simple app that demonstrates changing locale (changing app language) programmatically in Compose Multiplatform | MVVM, Kotlin Multiplatform, Kotlin Multiplatform Mobile, Compose Multiplatform, Jetpack Compose, ViewModel, Material3, Jetpack DataStore... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/cmp-locale-change) |
 
-# Wear OS Applications
+# Wear OS apps
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
 | **1** | **Stopwatch Wear OS** | A simple stopwatch app for Wear OS | Wear OS, Jetpack Compose, Material2, Kotlin Flows, Kotlin Coroutines, ViewModel... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/stopwatch-wear-os) |
 
-# Flutter Applications
+# Flutter apps
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
 | **1** | **WordPair Generator** | Flutter app to get and save word pairs | Flutter, Dart, Navigation, Material Design... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/word-pair-generator) |
 | **2** | **Notepad** | Flutter application that you can add and edit notes from cloud. It also implements authentication system. | Flutter, MVVM, Firebase, Injectable, GetIt, Bloc, Cubit, Freezed, AutoRoute, Material Design... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/notepad) |
 
-# React Native Applications
+# React Native apps
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
@@ -559,13 +559,13 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 | **3** | **Guess My Number** | React Native app that tries to guess your number written in TypeScript | React Native, React Hooks | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/guess-my-number) |
 | **4** | **Goal Tracker** | Simple React Native app that tracks your goals | React Native, React Hooks | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/goal-tracker) |
 
-# Desktop Applications
+# Desktop apps
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
 | **1** | **Stopwatch Desktop** | Simple Stopwatch Desktop application that is written using Jetpack Compose, Kotlin Coroutines... | Jetpack Compose, Kotlin Coroutines... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/stopwatch-desktop) |
 
-# Backend Applications
+# Backend apps
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
@@ -575,7 +575,7 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 | **4** | **Notification REST API** | Basic KTOR built REST API server to send requests to ONE SIGNAL and communicate with Android client app. | KTOR, KTOR Client, One Signal, Kotlin Serialization... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/notification-rest-api) |
 | **5** | **GoTest Web** | I wrote Firebase Cloud Functions with JavaScript in the Node.js environment. I also deployed them to Google Cloud. They run automatically in Google Servers with the schedule. | JavaScript, Firebase Cloud Functions | - |
 
-# Programming language and algorithm playgrounds
+# Programming Language and Algorithm playgrounds
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
