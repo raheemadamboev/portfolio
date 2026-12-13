@@ -19,7 +19,7 @@
 | <a href="https://github.com/raheemadamboev/portfolio#production-android-apps">Production Android apps</a> | 13 | 793 000+ |
 | <a href="https://github.com/raheemadamboev/portfolio#freelance-projects">Freelance projects</a> | 1 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#native-android-libraries">Native Android libraries</a> | 9 | - |
-| <a href="https://github.com/raheemadamboev/portfolio#native-android-apps">Hobby Native Android apps</a> | 239 | - |
+| <a href="https://github.com/raheemadamboev/portfolio#native-android-apps">Hobby Native Android apps</a> | 240 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#kotlin-multiplatform-apps">Hobby Kotlin Multiplatform apps</a> | 29 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#wear-os-apps">Hobby Wear OS apps</a> | 1 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#flutter-apps">Hobby Flutter apps</a> | 2 | - |
@@ -502,6 +502,7 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 | **237** | **M3 Expressive Slider** | A simple app that demonstrates using Sliders in Material3 Expressive | Jetpack Compose, Material3, Material3 Expressive, Slider... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/m3-expressive-slider) |
 | **238** | **M3 Expressive Floating Toolbar** | A simple app that demonstrates using FloatingToolbar in Material3 Expressive | Jetpack Compose, Material3, Material3 Expressive, Floating Toolbar... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/m3-expressive-floating-toolbar) |
 | **239** | **Media3 Custom Video Player** | A simple app that demonstrates implementing custom video player in Media3 | Jetpack Compose, Material3, Media3, ExoPlayer... | [![GitHub](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/media3-custom-video-player) |
+| **240** | **Claude Code ToDo Demo** | A simple app that demonstrates using Claude Code for developing simple ToDo app | Claude Code... | [![pic](https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raheemadamboev/claude-code-todo-demo) |
 
 # Kotlin Multiplatform apps
 
