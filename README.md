@@ -1,10 +1,10 @@
 <p>
  <a href="mailto:raheemadamboev@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
- <a href="https://play.google.com/store/apps/dev?id=5173702047357476752"><img src="https://img.shields.io/badge/Google%20Play%20Store-00875f?style=for-the-badge&logo=google&logoColor=white" alt="Google Play Store"></a>
- <a href="https://apps.apple.com/uz/developer/rakhimboy-adamboev/id1804725498"><img src="https://img.shields.io/badge/Apple%20App%20Store-7f8c8d?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store"></a>
- <a href="https://appgallery.huawei.com/#/app/C104420391"><img src="https://img.shields.io/badge/Huawei%20App%20Gallery-e14258?style=for-the-badge&logo=huawei&logoColor=white" alt="Huawei App Gallery"></a><br>
+ <a href="https://play.google.com/store/apps/dev?id=5173702047357476752"><img src="https://img.shields.io/badge/Google%20Play%20Store-00875f?style=for-the-badge&logo=google&logoColor=white" alt="Play Store"></a>
+ <a href="https://apps.apple.com/uz/developer/rakhimboy-adamboev/id1804725498"><img src="https://img.shields.io/badge/Apple%20App%20Store-7f8c8d?style=for-the-badge&logo=apple&logoColor=white" alt="App Store"></a>
+ <a href="https://appgallery.huawei.com/#/app/C104420391"><img src="https://img.shields.io/badge/Huawei%20App%20Gallery-e14258?style=for-the-badge&logo=huawei&logoColor=white" alt="App Gallery"></a><br>
  <a href="https://github.com/raheemadamboev"><img src="https://img.shields.io/badge/GitHub-35006a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
- <a href="https://stackoverflow.com/users/raheemadamboev"><img src="https://img.shields.io/badge/Stack%20Overflow-f58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
+ <a href="https://stackoverflow.com/users/raheemadamboev"><img src="https://img.shields.io/badge/Stack%20Overflow-f58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow"></a>
  <a href="http://linkedin.com/in/raheemadamboev"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MnYxLjU2aC4wNGMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEyek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"></a>
  <a href="https://telegram.me/raheem_adamboev"><img src="https://img.shields.io/badge/Blog-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Blog"></a>
  <a href="https://medium.com/@raheemadamboev"><img src="https://img.shields.io/badge/Medium-444444?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a><br>
@@ -44,9 +44,9 @@
  </a>
 </p>
 
-Notepad is a notes app that is completely offline and ad-free. Adding notes has never been this straightforward. Notes are saved automatically, deleted notes stay in the trash for 30 days, and you can protect everything with a PIN lock. The PIN lock is my own library, [Pin Lock Compose](https://github.com/raheemadamboev/pin-lock-compose). The app supports multiple languages (English, Russian, Uzbek).
+Notepad is a notes app that is completely offline and ad-free. Adding notes has never been this straightforward. Notes are saved automatically, deleted notes stay in the trash for 30 days, and you can protect everything with a PIN lock. The PIN lock is my own library, [Pin Lock Compose](https://github.com/raheemadamboev/pin-lock-compose).
 
-_The app was originally made with Material2 XML (Custom Views, Threading). It has been rebuilt with Material3 Jetpack Compose from scratch._
+_The app was originally made with Material2 XML. It has been rebuilt with Material3 Jetpack Compose from scratch._
 
 - **180 000+ downloads in Google Play Store so far**
 - **4.8 overall stars in Google Play Store**
