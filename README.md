@@ -16,7 +16,7 @@
 
 | Section | Count | Downloads |
 |----------|-------|-----------|
-| <a href="https://github.com/raheemadamboev/portfolio#production-android-apps">Production Android apps</a> | 13 | 794 000+ |
+| <a href="https://github.com/raheemadamboev/portfolio#production-android-apps">Production Android apps</a> | 13 | 793 000+ |
 | <a href="https://github.com/raheemadamboev/portfolio#freelance-projects">Freelance projects</a> | 1 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#native-android-libraries">Native Android libraries</a> | 9 | - |
 | <a href="https://github.com/raheemadamboev/portfolio#native-android-apps">Hobby Native Android apps</a> | 239 | - |
@@ -44,11 +44,11 @@
  </a>
 </p>
 
-Notepad is a notes app that is completely offline and ad-free. Adding notes has never been this straightforward. Notes are saved automatically, deleted notes stay in the trash for 30 days, and you can protect everything with a PIN lock. The PIN lock is my own library, [Pin Lock Compose](https://github.com/raheemadamboev/pin-lock-compose).
+Notepad is a notes app that is completely offline and ad-free. Adding notes has never been this straightforward. Notes are saved automatically, deleted notes stay in the trash for 30 days, and you can protect everything with a PIN lock. The PIN lock is my own library, [Pin Lock Compose](https://github.com/raheemadamboev/pin-lock-compose). It also supports dark mode and multiple languages.
 
 _The app was originally made with Material2 XML. It has been rebuilt with Material3 Jetpack Compose from scratch._
 
-- **180 000+ downloads in Google Play Store so far**
+- **181 000+ downloads in Google Play Store so far**
 - **4.8 overall stars in Google Play Store**
 
 MVVM, Jetpack Compose, Compose Destinations, Firebase, R8, Hilt, Kotlin Coroutines, Room, Jetpack Paging3, Jetpack WorkManager, Jetpack DataStore Preferences, Kotlin Flows, Process Death Handling, Material3, Git...
@@ -71,7 +71,7 @@ MVVM, Jetpack Compose, Compose Destinations, Firebase, R8, Hilt, Kotlin Coroutin
  </a>
 </p>
 
-A beautifully simple ToDo app that puts ease of use first. Whether you want a shopping list, a grocery list, or just have lots of things to remember, ToDo is built for you. It is fully offline, very fast, and very light: the APK is smaller than 2 MB. It also supports dark mode and multiple languages (English, Russian, Uzbek).
+A beautifully simple ToDo app that puts ease of use first. Whether you want a shopping list, a grocery list, or just have lots of things to remember, ToDo is built for you. It is fully offline, very fast, and very light: the APK is smaller than 2 MB. It also supports dark mode and multiple languages.
 
 _The app was originally made with Material2 XML. It has been migrated to Jetpack Compose from scratch completely, and later to Material3._
 
@@ -80,7 +80,7 @@ _The app was originally made with Material2 XML. It has been migrated to Jetpack
 
 Jetpack Compose, Compose Destinations, MVVM, Firebase, R8, Hilt Dependency Injection, Kotlin Coroutines, Room, Jetpack DataStore Preferences, Flow, StateFlow, Channel, Process Death Handling, Material3, Git...
 
-## 3. Buxgalteriya schyotlar rejasi - Accounting Codes
+## 3. Buxgalteriya schyotlar rejasi
 
 <p align="center">
  <img src="https://github.com/raheemadamboev/portfolio/blob/main/banner/Uzbekistan%20Accounting%20Codes%201.1.0.jpg" alt="Buxgalteriya schyotlar rejasi" width="869" height="416" />
@@ -95,7 +95,7 @@ Jetpack Compose, Compose Destinations, MVVM, Firebase, R8, Hilt Dependency Injec
  </a>
 </p>
 
-This app helps people learn the account codes that are used in bookkeeping in Uzbekistan. Users can play interactive quiz games and search for account codes by content and number. The app supports multiple languages (Uzbek, Russian). It is fully offline, lightweight, and extremely easy to use.
+This app helps people learn the account codes that are used in bookkeeping in Uzbekistan. Users can play interactive quiz games and search for account codes by content and number. The app supports multiple languages. It is fully offline, lightweight, and extremely easy to use.
 
 _The app was originally made with Material2 and LiveData. It has been rebuilt with Material3 from scratch._
 
@@ -116,7 +116,7 @@ MVVM, Material3, Firebase, Room, Hilt, Jetpack Navigation Component, Jetpack Dat
  </a>
 </p>
 
-This app helps people learn English irregular verbs by playing interactive quiz games. Users can also search for irregular verbs by name and definition. The app supports multiple languages (English, Uzbek, Russian). It is fully offline, lightweight, and extremely easy to use.
+This app helps people learn English irregular verbs by playing interactive quiz games. Users can also search for irregular verbs by name and definition. The app supports multiple languages. It is fully offline, lightweight, and extremely easy to use.
 
 _The app was originally made with Material2. It has been rebuilt with Material3 from scratch._
 
@@ -144,7 +144,7 @@ Solve multiple-choice questions and improve your English grammar by using the ap
 
 MVVM, Firebase, Room, Kotlin Coroutines, Hilt, Jetpack Navigation Component, Admob, GSON, Jetpack WorkManager, Material2, Kotlin Flows, Animations, Custom Views, R8, ProGuard, Git, ViewBinding, Notification, Completely robust to configuration changes and process death, Different screen layouts...
 
-## 6. GoTest - Testlar, Kitoblar, Imtihonlar platformasi (Tests, Books, Exams)
+## 6. GoTest - Testlar, Kitoblar, Imtihonlar platformasi
 
 <p align="center">
  <img src="https://github.com/raheemadamboev/portfolio/blob/main/banner/GoTest.jpg" alt="GoTest" width="869" height="416" />
@@ -162,12 +162,10 @@ GoTest is one of the biggest educational platforms in Uzbekistan. You can solve 
 - **Won top 40 place in International Startup Tournament [Unicorns SCO 2022](https://unicorns.uz/)**
 - **331 000+ downloads in Google Play Store so far**
 - **4.5 overall stars in Google Play Store**
-- **Top 3 grossing educational apps in Uzbekistan**
-- **Reached 1st place in educational apps in Google Play Store in August 2021**
 
 MVVM, Jetpack Navigation Component, Room, Kotlin Flows, Git, R8, Firebase, GSON, Kotlin Coroutines, Hilt, Glide, Click Payment, ExoPlayer2, ViewBinding, Jetpack Paging2, Material2, Custom Views, Animations, Threading, Deployment of Firebase Cloud Functions via JavaScript, Custom and Google authentication...
 
-## 7. Kichkina Shahzoda audio-kitobi - The Little Prince Audiobook
+## 7. Kichkina Shahzoda audio-kitobi
 
 <p align="center">
  <img src="https://github.com/raheemadamboev/portfolio/blob/main/banner/Kichkina%20Shahzoda%201.1.0.jpg" alt="Kichkina Shahzoda audio-kitobi" width="869" height="416" />
@@ -194,7 +192,7 @@ _The app was originally made with Material2 XML (Jetpack Navigation Component, V
 
 MVVM, Hilt, Jetpack Compose, Kotlin Coroutines, Kotlin Flows, Material3, ExoPlayer2, Git, Compose Destinations, Timber, R8, Firebase, Music Notification...
 
-## 8. Alisher Navoiy asarlari va testlar - Works and Tests
+## 8. Alisher Navoiy asarlari va testlar
 
 <p align="center">
  <img src="https://github.com/raheemadamboev/portfolio/blob/main/banner/Alisher%20Navoiy%20Flutter.jpg" alt="Alisher Navoiy asarlari va testlar" width="869" height="416" />
@@ -224,7 +222,7 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 
 | № | Name | Description | Tech stack | Navigation |
 |---|------|-------------|------------|------------|
-| **9** | **StockX Pro** | StockX Pro helps you manage your inventory, save time, and automate your job. You can add and sell inventory, add sizes, and share QR codes of products. You can also see your sales in the calendar, back up your data, and export it to an Excel file. The app supports multiple languages (English, Russian, Uzbek). There are more features... The app is no longer on Google Play. It had 2 000+ downloads and 4.6 overall stars there. | MVVM, Material Design, Room, Git, ViewBinding, Firebase, QR Code, Excel, Google Admob, Live search, R8... | - |
+| **9** | **StockX Pro** | StockX Pro helps you manage your inventory, save time, and automate your job. You can add and sell inventory, add sizes, and share QR codes of products. You can also see your sales in the calendar, back up your data, and export it to an Excel file. The app supports multiple languages. There are more features... The app is no longer on Google Play. It had 2 000+ downloads and 4.6 overall stars there. | MVVM, Material Design, Room, Git, ViewBinding, Firebase, QR Code, Excel, Google Admob, Live search, R8... | - |
 | **10** | **GoTest CEO** | This app helps to manage the GoTest platform. You can see analytics and revenue data, run important services and functions, and change the data of users, admins, and partners. | MVVM, Firebase, Hilt Dependency Injection, Kotlin Coroutines, ViewBinding, R8, Git, Glide, Jetpack Paging... | - |
 | **11** | **GoTest Partner** | Console app for GoTest partners. They can manage their followers and payments. | MVVM, Git, R8, Firebase, Kotlin Coroutines, Hilt Dependency Injection, Glide, ViewBinding, Material Design, Jetpack Paging, Threading... | - |
 | **12** | **GoTest Admin** | This app helps GoTest admins to manage educational content and materials. They can add, edit, and delete content and configure some fields. | MVVM, Firebase, Hilt Dependency Injection, Kotlin Coroutines, Glide, Git, ViewBinding, R8, Jetpack Paging, Algorithms... | - |
@@ -237,7 +235,7 @@ Flutter, MVVM, AutoRoute, Bloc, Cubit, RxDart, Freezed, Drift, SQLite3, Path, Fi
 - Worked and communicated with the client very well
 - Satisfied and happy client
 - Finished before a tight deadline
-- Developed 2 native Android apps and 1 Firebase server from scratch
+- Developed 2 native Android apps from scratch and configured Firebase server
 - Created the Google Cloud Console account
 - Created the Google Play Developer account
 - Uploaded the release app to Google Play Store
