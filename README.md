@@ -142,7 +142,7 @@ Solve multiple-choice questions and improve your English grammar by using the ap
 - **39 000+ downloads in Google Play Store so far**
 - **4.4 overall stars in Google Play Store**
 
-MVVM, Firebase, Room, Kotlin Coroutines, Hilt, Jetpack Navigation Component, Admob, GSON, Jetpack WorkManager, Material2, Kotlin Flows, Animations, Custom Views, R8, ProGuard, Git, ViewBinding, Notification, Completely robust to configuration changes and process death, Different screen layouts...
+MVVM, Firebase, Room, Kotlin Coroutines, Hilt, Jetpack Navigation Component, GSON, Material3, Kotlin Flows, Animations, Custom Views, R8, ProGuard, Git, ViewBinding, Notification, Completely robust to configuration changes and process death, Different screen layouts...
 
 ## 6. GoTest - Testlar, Kitoblar, Imtihonlar platformasi
 
